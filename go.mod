@@ -3,14 +3,14 @@ module github.com/k8snetworkplumbingwg/sriov-network-metrics-exporter
 go 1.26.0
 
 require (
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
 	github.com/vishvananda/netlink v1.3.1
 	golang.org/x/time v0.16.0
 	google.golang.org/grpc v1.85.0
-	k8s.io/kubelet v0.36.6
+	k8s.io/kubelet v0.36.7
 )
 
 require (
